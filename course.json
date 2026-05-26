@@ -16,7 +16,7 @@
   "lessons": 12,
   "cover": "机",
   "status": "PPT 生成中",
-  "githubRepo": "",
+  "githubRepo": "likefallwind/machinelearning-course",
   "slideImageSize": {
     "width": 1920,
     "height": 1080
@@ -3683,7 +3683,7 @@
     "license": "CC BY-SA 4.0",
     "publishedAt": null
   },
-  "updatedAtTs": 1779759122358,
+  "updatedAtTs": 1779769919248,
   "updatedAt": "刚刚",
   "videos": {
     "c1": {
@@ -3747,6 +3747,30 @@
       "builtAt": 1779759122358
     }
   },
-  "publish": {},
-  "slidePdfs": {}
+  "publish": {
+    "repo": "likefallwind/machinelearning-course",
+    "branch": "main",
+    "repoUrl": "https://github.com/likefallwind/machinelearning-course",
+    "commitUrl": "https://github.com/likefallwind/machinelearning-course/commit/22cd8097f822ffb7254f774b8ee1b025ba3cb949",
+    "fileCount": 413,
+    "publishedAt": 1779765389147,
+    "mode": "direct",
+    "prUrl": null,
+    "prNumber": null,
+    "prBranch": null
+  },
+  "slidePdfs": {
+    "c1": {
+      "pdfFile": "lesson1/lesson-01-course.pdf",
+      "pdfUrl": "/course-files/机器学习基础-mpl2mivv-Xn0-WABIiQiJ1Re7/lesson1/lesson-01-course.pdf",
+      "filename": "lesson-01-course.pdf",
+      "generatedAt": 1779769910033
+    },
+    "c2": {
+      "pdfFile": "lesson2/lesson-02-course.pdf",
+      "pdfUrl": "/course-files/机器学习基础-mpl2mivv-Xn0-WABIiQiJ1Re7/lesson2/lesson-02-course.pdf",
+      "filename": "lesson-02-course.pdf",
+      "generatedAt": 1779769919232
+    }
+  }
 }
