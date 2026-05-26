@@ -3683,7 +3683,7 @@
     "license": "CC BY-SA 4.0",
     "publishedAt": null
   },
-  "updatedAtTs": 1779769919248,
+  "updatedAtTs": 1779771118333,
   "updatedAt": "刚刚",
   "videos": {
     "c1": {
@@ -3751,13 +3751,13 @@
     "repo": "likefallwind/machinelearning-course",
     "branch": "main",
     "repoUrl": "https://github.com/likefallwind/machinelearning-course",
-    "commitUrl": "https://github.com/likefallwind/machinelearning-course/commit/22cd8097f822ffb7254f774b8ee1b025ba3cb949",
-    "fileCount": 413,
-    "publishedAt": 1779765389147,
-    "mode": "direct",
-    "prUrl": null,
-    "prNumber": null,
-    "prBranch": null
+    "commitUrl": "https://github.com/likefallwind/machinelearning-course/commit/428f831766cf1d9cb34b45b67954ca7d64d9f321",
+    "fileCount": 415,
+    "publishedAt": 1779771118333,
+    "mode": "pr",
+    "prUrl": "https://github.com/likefallwind/machinelearning-course/pull/1",
+    "prNumber": 1,
+    "prBranch": "coursemaker/sync-20260526-044824"
   },
   "slidePdfs": {
     "c1": {
